@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dschungel Snake Spiel</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <h1>🐍 Dschungel Snake 🌿</h1>
+        <div class="game-info">
+            <p>Punkte: <span id="score">0</span></p>
+            <p>Highscore: <span id="highscore">0</span></p>
+        </div>
+        <canvas id="gameCanvas" width="600" height="600"></canvas>
+        <div class="controls">
+            <p>Steuerung: Pfeiltasten ⬆️ ⬇️ ⬅️ ➡️</p>
+            <button id="startBtn">Spiel Starten</button>
+            <button id="pauseBtn">Pause</button>
+        </div>
+        <div class="instructions">
+            <h3>Spielanleitung:</h3>
+            <ul>
+                <li>Sammle die roten Früchte 🔴</li>
+                <li>Vermeide die Wände und deinen eigenen Körper</li>
+                <li>Je länger die Schlange, desto mehr Punkte!</li>
+            </ul>
+        </div>
+    </div>
+    <script src="{{ url_for('static', filename='js/game.js') }}"></script>
+</body>
+</html>
